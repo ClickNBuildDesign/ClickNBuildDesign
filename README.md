@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I’m Zara
 
-<!--
-**ClickNBuildDesign/ClickNBuildDesign** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Web Designer & Front-End Developer  
+ Based in Canada  
+ Founder of Click N Build  
 
-Here are some ideas to get you started:
+I design and build modern, responsive websites that combine creativity with clean, functional code.  
+My focus is on user experience, accessibility, and professional UI design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+##  Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- WordPress
+- UI/UX Design
+- Git & GitHub
+- PHP & MySQL
+
+---
+
+##  Featured Projects
+
+-  Portfolio Website (Click N Build)
+-  Responsive Landing Pages
+-  WordPress Theme Projects
+-  AJAX & PHP Projects
+
+---
+
+##  Currently Working On
+
+- Improving JavaScript skills
+- Building full front-end projects
+- Expanding my professional portfolio
+
+---
+
+##  Connect With Me
+
+-  Email: clicknbuilddesgin@gmail.com
+-  Portfolio: coming soon /  https://clicknbuild.net/
